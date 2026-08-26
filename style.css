@@ -1,0 +1,19 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+.cabecalho{
+  background-color: rgb(43, 226, 150);
+height: 50%;
+display:flex;
+justify-content: space-between;
+gap: 40px;
+}
+.nav{
+   text-align: right; 
+   
+}
